@@ -24,7 +24,21 @@ window.NazimPackage=(()=>{
   async function convert(obj){if(!obj||typeof obj!=='object')return;for(const [key,v] of Object.entries(obj)){if(typeof v==='string'&&/^data:(image\/(png|jpeg|webp|gif)|video\/(mp4|webm));base64,/i.test(v)){const blob=await (await fetch(v)).blob(),ext=({'image/jpeg':'jpg','image/png':'png','image/webp':'webp','image/gif':'gif','video/mp4':'mp4','video/webm':'webm'})[blob.type];const path='assets/uploads/legacy-'+crypto.randomUUID()+'.'+ext;extra[path]=blob;obj[key]=path}else if(v&&typeof v==='object')await convert(v)}}
   await convert(snapshot);
   const manifest=await (await fetch('assets-manifest.json',{cache:'no-store'})).json();
-  for(const p of new Set([...manifest.files,...Nazim.collectAssets(snapshot)])){if(p==='content.js')continue;status('Collecting '+p+'…');files.set(p,extra[p]||await fetchFile(p))}
+  const requiredAssets=Nazim.collectAssets(snapshot);
+  const optionalDocs=new Set(['README.md','START-HERE-BANGLA.txt']);
+  for(const p of new Set([...manifest.files,...requiredAssets])){
+   if(p==='content.js')continue;
+   status('Collecting '+p+'…');
+   try{files.set(p,extra[p]||await fetchFile(p))}
+   catch(err){
+    // Hosting platforms may not publish repository documentation or deployment config.
+    if(optionalDocs.has(p)&&!requiredAssets.has(p))continue;
+    if(p==='vercel.json'){files.set(p,new Blob([JSON.stringify({framework:null,buildCommand:null,outputDirectory:'.'},null,2)+'\n'],{type:'application/json'}));continue}
+    throw err;
+   }
+  }
+  // Keep the exported manifest consistent with the actual archive.
+  files.set('assets-manifest.json',new Blob([JSON.stringify({...manifest,files:[...files.keys()]},null,2)+'\n'],{type:'application/json'}));
   files.set('content.js',new Blob(['window.SITE_CONTENT = '+JSON.stringify(snapshot,null,2)+';\n'],{type:'application/javascript'}));
   return makeZip(files,status);
  }
