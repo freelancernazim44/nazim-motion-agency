@@ -467,26 +467,10 @@ window.SITE_CONTENT = {
     {
       "name": "Adobe Stock",
       "icon": {
-        "src": "assets/stock-art.png",
-        "crop": [
-          86,
-          248,
-          83,
-          85,
-          1672,
-          941
-        ]
+        "src": "assets/uploads/df0b8fb0-0d18-41b7-875e-17d143817fcb.png"
       },
       "image": {
-        "src": "assets/stock-art.png",
-        "crop": [
-          55,
-          350,
-          370,
-          395,
-          1672,
-          941
-        ]
+        "src": "assets/uploads/d904d3af-937f-4bdc-96be-05c82d3831f6.png"
       },
       "url": "",
       "sample": true
@@ -494,26 +478,10 @@ window.SITE_CONTENT = {
     {
       "name": "Shutterstock",
       "icon": {
-        "src": "assets/stock-art.png",
-        "crop": [
-          496,
-          248,
-          83,
-          85,
-          1672,
-          941
-        ]
+        "src": "assets/uploads/85337e54-6182-4e74-af7b-f5a948d300f1.png"
       },
       "image": {
-        "src": "assets/stock-art.png",
-        "crop": [
-          465,
-          350,
-          370,
-          395,
-          1672,
-          941
-        ]
+        "src": "assets/uploads/7af8e9a6-2658-4f05-9645-f41036cfeae3.png"
       },
       "url": "",
       "sample": true
@@ -521,26 +489,10 @@ window.SITE_CONTENT = {
     {
       "name": "Vecteezy",
       "icon": {
-        "src": "assets/stock-art.png",
-        "crop": [
-          888,
-          248,
-          83,
-          85,
-          1672,
-          941
-        ]
+        "src": "assets/uploads/eb02221f-9fa5-4bbb-a537-ad391b22073e.png"
       },
       "image": {
-        "src": "assets/stock-art.png",
-        "crop": [
-          857,
-          350,
-          370,
-          395,
-          1672,
-          941
-        ]
+        "src": "assets/uploads/b6c7ab07-96dc-46b6-8bf3-8e2f5823ffa9.png"
       },
       "url": "",
       "sample": true
@@ -548,26 +500,10 @@ window.SITE_CONTENT = {
     {
       "name": "Freepik",
       "icon": {
-        "src": "assets/stock-art.png",
-        "crop": [
-          1287,
-          248,
-          83,
-          85,
-          1672,
-          941
-        ]
+        "src": "assets/uploads/e654d93c-0fd5-4c42-8e4a-159be864e2f3.png"
       },
       "image": {
-        "src": "assets/stock-art.png",
-        "crop": [
-          1256,
-          350,
-          370,
-          395,
-          1672,
-          941
-        ]
+        "src": "assets/uploads/3b4e0954-fe01-415b-84ca-92cb2faaf278.jpg"
       },
       "url": "",
       "sample": true
