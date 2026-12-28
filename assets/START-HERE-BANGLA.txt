@@ -1,0 +1,14 @@
+Nazim Motion Agency — স্থায়ী ব্যাকআপসহ Content Studio
+
+১. আগের ডিজাইন, লেআউট ও পাবলিক CSS অপরিবর্তিত। ZIP Extract করুন।
+২. GitHub-এ আগের রিপোজিটরির root-এ ফাইল ও assets ফোল্ডার আপলোড করুন; ZIP নিজে আপলোড নয়। Settings → Pages → main / (root)। অথবা Vercel static project-এ ডেপ্লয় করুন।
+৩. editor.html ওপেন করুন। এক সময়ে একটি Editor tab ব্যবহার করুন।
+৪. ছবি, টাইটেল, প্রোজেক্ট ডিটেইলস এডিট করুন। ছবি সর্বোচ্চ 25 MiB এবং MP4/WebM ভিডিও 250 MiB পর্যন্ত লোকাল ড্রাফট/ZIP-এ সংযুক্ত করা যাবে।
+৫. Save local draft → Preview draft → Export website ZIP। ZIP Downloads-এ রেখে দিন এবং প্রিভিউ যাচাই করুন। ড্রাফট ব্রাউজার মুছে ফেললে হারাতে পারে, ZIP-ই আলাদা ব্যাকআপ।
+৬. ZIP Extract করে নতুন content.js এবং assets সহ সব ফাইল একই স্থানে আপলোড করুন। পরে GitHub Pages/Vercel deployment শেষ হলে Incognito-তে লাইভ সাইট পরীক্ষা করুন।
+৭. বড় ভিডিও: GitHub-এর browser upload সীমা প্রতি ফাইলে 25 MiB, সাধারণ Git সীমা 100 MiB। 120–200 MB ভিডিওর জন্য YouTube (Unlisted, embedding allowed) অথবা অনুমোদিত public MP4/WebM hosting-এর লিংক ব্যবহার করুন। Vercel-এর নিজস্ব পরিকল্পনা ও deploy size সীমা রয়েছে। ভিডিওর গুণমান কমানোর দরকার নেই। ভিডিওর নিজের fullscreen controls আছে এবং আসল ratio কাটা হয় না।
+৮. পুরোনো লোকাল ড্রাফট থাকলে Recover saved draft। ZIP থেকে পুনরুদ্ধারের জন্য Import backup ZIP / content.js-এ এই Editor থেকে Export করা আসল ZIP বেছে নিন। শুধু content.js দিলে অনুপস্থিত ছবি/ভিডিও ফেরত আসবে না।
+৯. Save local draft লাইভ প্রকাশ নয়। কোনো backend, লগইন বা remote sync নয়। ক্লায়েন্টের অনুমতি ও গোপনীয়তা নিশ্চিত করে প্রকাশ করুন।
+১০. সর্বশেষ পাওয়া content.js-এ কেবল নতুন hero ছিল। সেটি সংরক্ষিত আছে; অনুপস্থিত গতকালের পোর্টফোলিও আলাদা ব্যাকআপ না থাকলে এখানে ফেরত আনা সম্ভব হয়নি।
+
+Vercel Hobby ব্যক্তিগত/অবাণিজ্যিক ব্যবহারের জন্য; ব্যবসায়িক ওয়েবসাইটের জন্য উপযুক্ত বাণিজ্যিক প্ল্যান দেখুন। https://vercel.com/docs/limits
