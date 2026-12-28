@@ -6,7 +6,7 @@ window.SITE_CONTENT = {
     "tagline": "SOCIAL MEDIA MARKETER",
     "summary": "Digital Marketing • Creative Design • Motion Graphics",
     "hero": {
-      "src": "assets/uploads/hero-original.png"
+      "src": "assets/uploads/406dc993-a781-4762-8ddb-a431c9b748e7.png"
     },
     "aboutPhoto": {
       "src": "assets/about-art.png",
