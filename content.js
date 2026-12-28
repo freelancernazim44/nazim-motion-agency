@@ -91,82 +91,42 @@ window.SITE_CONTENT = {
       },
       "proof": [
         {
-          "title": "Ad Creative",
-          "description": "",
+          "title": "E-commerce Facebook Ads Campaign",
+          "description": "Facebook advertising campaigns focused on website purchases, product promotion, audience targeting and campaign performance.",
           "image": {
-            "src": "assets/proof-art.png",
-            "crop": [
-              91,
-              308,
-              480,
-              217,
-              1672,
-              941
-            ]
+            "src": "assets/uploads/f55a3e5a-b652-4c32-b4c4-2197ced671bd.png"
           },
           "sample": true
         },
         {
-          "title": "Product Campaign",
-          "description": "",
+          "title": "Facebook Sales & Conversion Campaign",
+          "description": "Sales-focused Facebook advertising with purchase tracking, budget management and cost-per-result analysis.",
           "image": {
-            "src": "assets/proof-art.png",
-            "crop": [
-              599,
-              308,
-              481,
-              217,
-              1672,
-              941
-            ]
+            "src": "assets/uploads/599ac906-5e11-4426-a0c4-9710fa214ec7.png"
           },
           "sample": true
         },
         {
-          "title": "Audience Strategy",
-          "description": "",
+          "title": "Facebook Messaging & Audience Growth",
+          "description": "Facebook campaigns focused on messaging conversations, audience reach, engagement and page growth.",
           "image": {
-            "src": "assets/proof-art.png",
-            "crop": [
-              1109,
-              308,
-              481,
-              217,
-              1672,
-              941
-            ]
+            "src": "assets/uploads/45912b7e-d6b6-4d0f-8bce-fa7bd00b81e0.png"
           },
           "sample": true
         },
         {
-          "title": "Creative Testing",
-          "description": "",
+          "title": "Online Store Purchase Campaign",
+          "description": "Conversion-focused advertising for an online store, highlighting website purchases and campaign efficiency.",
           "image": {
-            "src": "assets/proof-art.png",
-            "crop": [
-              178,
-              607,
-              644,
-              202,
-              1672,
-              941
-            ]
+            "src": "assets/uploads/6395a98b-e1fa-483b-a39b-241eacb9bc2c.png"
           },
           "sample": true
         },
         {
-          "title": "Campaign Reporting",
-          "description": "",
+          "title": "Meta Ads Performance & Optimization",
+          "description": "Meta advertising performance analysis, campaign monitoring, budget optimization and results reporting.",
           "image": {
-            "src": "assets/proof-art.png",
-            "crop": [
-              849,
-              607,
-              647,
-              202,
-              1672,
-              941
-            ]
+            "src": "assets/uploads/0695820d-d21b-4fd2-bdc0-83291ddaf813.png"
           },
           "sample": true
         }
@@ -189,42 +149,42 @@ window.SITE_CONTENT = {
       },
       "proof": [
         {
-          "title": "Project 1",
-          "description": "",
+          "title": "Instagram Taxi Business Promotion",
+          "description": "Instagram marketing focused on business visibility, audience growth and customer engagement for a taxi service.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/0410f5ca-94a4-4438-b519-17a781e8ba42.png"
           },
           "sample": true
         },
         {
-          "title": "Project 2",
-          "description": "",
+          "title": "Facebook Profile Growth Campaign",
+          "description": "Facebook audience development focused on profile visibility, follower growth and engagement.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/f17463fe-3856-4ed6-bb23-e5834502b3f8.png"
           },
           "sample": true
         },
         {
-          "title": "Project 3",
-          "description": "",
+          "title": "Instagram Photography Profile Promotion",
+          "description": "Instagram marketing strategy for a photography profile, focused on content visibility and audience development.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/e1d187ac-1979-4f61-b494-f255c45e0bd7.png"
           },
           "sample": true
         },
         {
-          "title": "Project 4",
-          "description": "",
+          "title": "Instagram Personal Brand Growth",
+          "description": "Personal profile promotion focused on Instagram reach, audience growth and content engagement.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/e2339d26-3a6c-4587-820f-441835c41cc0.png"
           },
           "sample": true
         },
         {
-          "title": "Project 5",
-          "description": "",
+          "title": "Instagram E-commerce Brand Promotion",
+          "description": "Instagram marketing for a sportswear business, focused on product visibility, brand awareness and audience growth.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/41f16c8c-eff2-4468-8ddb-f03c4604461e.png"
           },
           "sample": true
         }
@@ -247,42 +207,42 @@ window.SITE_CONTENT = {
       },
       "proof": [
         {
-          "title": "Project 1",
-          "description": "",
+          "title": "YouTube Video SEO Optimization",
+          "description": "YouTube video optimization focused on keyword research, metadata improvement, video tags and vidIQ SEO score enhancement.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/e6d5b0e0-3d14-49c3-b11e-3963030b07a8.png"
           },
           "sample": true
         },
         {
-          "title": "Project 2",
-          "description": "",
+          "title": "YouTube SEO – 100/100 vidIQ Score",
+          "description": "YouTube video optimization focused on relevant keywords, video tags, titles and descriptions.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/4fdff64b-f293-4604-81c4-a20d7d90644c.png"
           },
           "sample": true
         },
         {
-          "title": "Project 3",
-          "description": "",
+          "title": "YouTube Travel Video SEO – 98.1/100",
+          "description": "YouTube video SEO optimization, keyword research, title and description optimization, and video tag optimization, achieving a 98.1/100 vidIQ SEO score.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/c084291a-4000-4bc8-9b56-ce4969d2956b.png"
           },
           "sample": true
         },
         {
-          "title": "Project 4",
-          "description": "",
+          "title": "YouTube SEO & Video Performance",
+          "description": "YouTube video performance case study featuring 167.6K views, 3,000 watch hours, 2.3K subscribers gained, and 65.9% traffic from YouTube Search.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/2133f63c-b7d9-47fe-b4cf-51a7ef30f8d9.png"
           },
           "sample": true
         },
         {
-          "title": "Project 5",
-          "description": "",
+          "title": "YouTube SEO & Audience Reach",
+          "description": "YouTube video performance case study featuring 396.3K impressions, 7.8% click-through rate, 62.7K views, and 34.3K unique viewers.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/4aa5edd7-a896-4c6f-a48c-14a3ff09492d.png"
           },
           "sample": true
         }
@@ -305,42 +265,42 @@ window.SITE_CONTENT = {
       },
       "proof": [
         {
-          "title": "Project 1",
-          "description": "",
+          "title": "Luxury Jewelry Business Page Setup",
+          "description": "Professional Facebook business page setup for Regal Radiance, including custom logo, cover design, brand identity and page optimization.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/9db5ff8f-380b-46c1-a42f-febbeb468d4e.png"
           },
           "sample": true
         },
         {
-          "title": "Project 2",
-          "description": "",
+          "title": "Restaurant Facebook Page Setup",
+          "description": "Facebook business page setup and branding for Pizza Haven, including professional profile design, custom cover photo and business information optimization.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/2485add5-2536-4581-bc20-7f17c82bebcf.png"
           },
           "sample": true
         },
         {
-          "title": "Project 3",
-          "description": "",
+          "title": "Fashion & Beauty Business Page Setup",
+          "description": "Professional Facebook page setup for a fashion and beauty business, featuring premium branding, custom cover design and profile optimization.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/2ddc39eb-b03b-43bf-89c4-dadc3880d9e7.png"
           },
           "sample": true
         },
         {
-          "title": "Project 4",
-          "description": "",
+          "title": "Food Business Page Branding & Optimization",
+          "description": "Complete Facebook business page setup for Red Roof Pizzeria, including logo design, custom cover photo, business branding and page optimization.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/d203711c-0903-444d-977e-95eb99f6876e.png"
           },
           "sample": true
         },
         {
-          "title": "Project 5",
-          "description": "",
+          "title": "Saudi Arabia Job Post – Facebook Ads Campaign",
+          "description": "Facebook engagement campaign for a Saudi Arabia job post, achieving 700 post engagements, 7,395 reach and 12,589 impressions with a total ad spend of $5.80.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/aa0a1dcd-cb47-4f76-8898-c062a3be21b2.webp"
           },
           "sample": true
         }
@@ -363,42 +323,42 @@ window.SITE_CONTENT = {
       },
       "proof": [
         {
-          "title": "Project 1",
-          "description": "",
+          "title": "Creative Social Media Post Design",
+          "description": "Professional social media design concepts for beauty, food, electronics and beverage brands, featuring premium product visuals, creative typography and attractive advertising layouts.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/61f184a3-3bdd-4001-80ee-17ac16d2d01b.png"
           },
           "sample": true
         },
         {
-          "title": "Project 2",
-          "description": "",
+          "title": "Professional Logo & Brand Identity Design",
+          "description": "Creative logo and brand identity concepts featuring unique visual identities, professional color palettes, typography, business stationery and premium branding mockups.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/92ec438b-cb52-45ea-a6bf-17a794d1920a.png"
           },
           "sample": true
         },
         {
-          "title": "Project 3",
-          "description": "",
+          "title": "Premium Product Packaging & Label Design",
+          "description": "Creative product packaging and label design concepts featuring premium branding, attractive packaging layouts and realistic product mockups.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/c1d5b381-8fab-46bf-b751-244cf673e82c.png"
           },
           "sample": true
         },
         {
-          "title": "Project 4",
-          "description": "",
+          "title": "Professional Advertising Banner & Cover Design",
+          "description": "Creative advertising banners, Facebook covers and promotional design concepts featuring premium visuals, modern typography and professional marketing layouts.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/02ce1c06-96f9-419c-b7cb-5b46d2f6487a.png"
           },
           "sample": true
         },
         {
-          "title": "Project 5",
-          "description": "",
+          "title": "Creative Product Advertisement Design",
+          "description": "Premium product advertising concepts featuring realistic product visuals, creative compositions, dynamic lighting and professional promotional graphics.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/0660a7c4-abf3-400e-9734-091ece8d7e31.png"
           },
           "sample": true
         }
@@ -421,42 +381,42 @@ window.SITE_CONTENT = {
       },
       "proof": [
         {
-          "title": "Project 1",
-          "description": "",
+          "title": "Cinematic AI Product Commercial",
+          "description": "AI-assisted product commercial concepts featuring cinematic product visuals, dynamic motion effects, premium lighting and creative advertising compositions.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/f77eaf1c-1900-49e3-80c9-e6f8eaddb971.jpg"
           },
           "sample": true
         },
         {
-          "title": "Project 2",
-          "description": "",
+          "title": "Cinematic Logo Animation & Brand Intro",
+          "description": "Creative logo animation and brand intro concepts featuring cinematic lighting, dynamic particle effects, 3D logo reveals and premium visual storytelling.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/64544f95-eaaf-44ec-a058-3cdd45b9f92e.png"
           },
           "sample": true
         },
         {
-          "title": "Project 3",
-          "description": "",
+          "title": "Creative Social Media Video Advertisements",
+          "description": "Short-form video advertising concepts for Facebook, Instagram Reels and YouTube Shorts, featuring dynamic product visuals, creative storytelling and engaging motion graphics.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/50bf6ac6-b72c-41ae-b116-12fbe8fee126.png"
           },
           "sample": true
         },
         {
-          "title": "Project 4",
-          "description": "",
+          "title": "Professional Motion Graphics & Explainer Video",
+          "description": "Creative motion graphics and explainer video concepts for business promotions, website tutorials, service presentations and animated visual storytelling.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/64464300-fcfd-4c65-a9cb-303915e7086d.png"
           },
           "sample": true
         },
         {
-          "title": "Project 5",
-          "description": "",
+          "title": "Creative UGC Style Video Advertisement",
+          "description": "AI-assisted UGC-style video advertising concepts featuring natural product demonstrations, lifestyle presentations, creative storytelling and social media promotional visuals.",
           "image": {
-            "src": ""
+            "src": "assets/uploads/f7ac6d6b-deb5-46bf-a951-e56df1f89fdf.png"
           },
           "sample": true
         }
