@@ -358,7 +358,7 @@ window.SITE_CONTENT = {
           "title": "Creative Product Advertisement Design",
           "description": "Premium product advertising concepts featuring realistic product visuals, creative compositions, dynamic lighting and professional promotional graphics.",
           "image": {
-            "src": "assets/uploads/0660a7c4-abf3-400e-9734-091ece8d7e31.png"
+            "src": "assets/uploads/13bf5b71-3074-4f0e-bb0d-62021a8859e6.png"
           },
           "sample": true
         }
