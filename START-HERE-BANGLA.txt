@@ -1,71 +1,14 @@
-NAZIM MOTION AGENCY — নতুন ওয়েবসাইট
-=================================
-প্রথমে ZIP ফাইল Extract / Unzip করুন।
-ফোল্ডারের ভেতরে index.html, styles.css, app.js, shared.js, content.js,
-editor.html, editor.js, editor.css ও assets ফোল্ডার আছে।
+Nazim Motion Agency — স্থায়ী ব্যাকআপসহ Content Studio
 
-১. GitHub-এ প্রথমবার প্রকাশ
------------------------------
-আগের ওয়েবসাইট অপরিবর্তিত রাখতে একটি নতুন Public repository তৈরি করুন।
-Repository name: nazim-motion-agency
-Description: Professional digital marketing, creative design and motion graphics portfolio.
-Add README / .gitignore / license: Off.
-Create repository চাপুন। তারপর uploading an existing file চাপুন।
-Extract করা ফোল্ডারের ভেতরের সব ফাইল এবং assets ফোল্ডার একসঙ্গে Drag & Drop করুন।
-ZIP বা বাইরের nazim-motion-agency ফোল্ডারটি আপলোড করবেন না।
-index.html যেন রিপোজিটরির মূল (root) ফোল্ডারে থাকে।
-Commit changes চাপুন।
-Settings > Pages > Deploy from a branch > main > /(root) > Save।
-প্রকাশ শেষ হলে Settings > Pages-এ Visit site লিংক পাবেন।
+১. আগের ডিজাইন, লেআউট ও পাবলিক CSS অপরিবর্তিত। ZIP Extract করুন।
+২. GitHub-এ আগের রিপোজিটরির root-এ ফাইল ও assets ফোল্ডার আপলোড করুন; ZIP নিজে আপলোড নয়। Settings → Pages → main / (root)। অথবা Vercel static project-এ ডেপ্লয় করুন।
+৩. editor.html ওপেন করুন। এক সময়ে একটি Editor tab ব্যবহার করুন।
+৪. ছবি, টাইটেল, প্রোজেক্ট ডিটেইলস এডিট করুন। ছবি সর্বোচ্চ 25 MiB এবং MP4/WebM ভিডিও 250 MiB পর্যন্ত লোকাল ড্রাফট/ZIP-এ সংযুক্ত করা যাবে।
+৫. Save local draft → Preview draft → Export website ZIP। ZIP Downloads-এ রেখে দিন এবং প্রিভিউ যাচাই করুন। ড্রাফট ব্রাউজার মুছে ফেললে হারাতে পারে, ZIP-ই আলাদা ব্যাকআপ।
+৬. ZIP Extract করে নতুন content.js এবং assets সহ সব ফাইল একই স্থানে আপলোড করুন। পরে GitHub Pages/Vercel deployment শেষ হলে Incognito-তে লাইভ সাইট পরীক্ষা করুন।
+৭. বড় ভিডিও: GitHub-এর browser upload সীমা প্রতি ফাইলে 25 MiB, সাধারণ Git সীমা 100 MiB। 120–200 MB ভিডিওর জন্য YouTube (Unlisted, embedding allowed) অথবা অনুমোদিত public MP4/WebM hosting-এর লিংক ব্যবহার করুন। Vercel-এর নিজস্ব পরিকল্পনা ও deploy size সীমা রয়েছে। ভিডিওর গুণমান কমানোর দরকার নেই। ভিডিওর নিজের fullscreen controls আছে এবং আসল ratio কাটা হয় না।
+৮. পুরোনো লোকাল ড্রাফট থাকলে Recover saved draft। ZIP থেকে পুনরুদ্ধারের জন্য Import backup ZIP / content.js-এ এই Editor থেকে Export করা আসল ZIP বেছে নিন। শুধু content.js দিলে অনুপস্থিত ছবি/ভিডিও ফেরত আসবে না।
+৯. Save local draft লাইভ প্রকাশ নয়। কোনো backend, লগইন বা remote sync নয়। ক্লায়েন্টের অনুমতি ও গোপনীয়তা নিশ্চিত করে প্রকাশ করুন।
+১০. সর্বশেষ পাওয়া content.js-এ কেবল নতুন hero ছিল। সেটি সংরক্ষিত আছে; অনুপস্থিত গতকালের পোর্টফোলিও আলাদা ব্যাকআপ না থাকলে এখানে ফেরত আনা সম্ভব হয়নি।
 
-যদি username freelancernazim44 থাকে, প্রত্যাশিত ওয়েবসাইট:
-https://freelancernazim44.github.io/nazim-motion-agency/
-এডিটর:
-https://freelancernazim44.github.io/nazim-motion-agency/editor.html
-(ভিন্ন username বা repo name দিলে লিংকও সেই অনুযায়ী বদলাবে।)
-
-২. কোনো কোড না লিখে এডিট
------------------------------
-ওয়েবসাইটের ঠিকানার শেষে editor.html লিখে খুলুন।
-বাম দিকে Profile & home, About Me, Services & client proof,
-Stock portfolios, Motion video portfolio, Skills & experience,
-Why choose me, Client reviews, Contact & social, Headings, buttons & footer পাবেন।
-
-লেখা: বক্সে লিখুন।
-ছবি: Choose file থেকে JPG/PNG/WebP/GIF ছবি (সর্বোচ্চ 2 MB) নির্বাচন করুন।
-কিংবা ছবি লিংক লিখে Use image URL / path চাপুন।
-পোর্টফোলিও: Services & client proof-এ সার্ভিস নির্বাচন করুন।
-+ Add new চাপলে আরও প্রজেক্ট যোগ হবে। ৫টির সীমা নেই।
-প্রকৃত কাজের ছবি যোগ করে Sample টিক তুলে দিন।
-পুরোনো কাজের ব্যক্তিগত তথ্য ঢেকে বা অনুমতি নিয়ে প্রকাশ করুন।
-Motion video portfolio: YouTube link, direct MP4/WebM URL বা
-assets/video.mp4 লিখতে পারবেন। ছোট MP4/WebM 10 MB পর্যন্ত সরাসরি যোগ করতে পারবেন।
-বড় ভিডিও GitHub assets-এ আলাদাভাবে আপলোড করুন বা ভিডিও হোস্ট ব্যবহার করুন।
-GitHub web upload-এ একটি ফাইল সর্বোচ্চ 25 MB; content.js-ও 24 MB-এর নিচে রাখতে হবে।
-Stock portfolios: নিজস্ব Adobe Stock, Shutterstock, Vecteezy, Freepik URL দিন।
-Reviews: শুধু প্রকৃত ক্লায়েন্টের অনুমোদিত রিভিউ, নাম ও ছবি যোগ করুন।
-Contact & social: নিজের সঠিক যোগাযোগের তথ্য এবং সোশ্যাল মিডিয়া লিংক দিন।
-Headings, buttons & footer: সেকশন শিরোনাম, বাটন ও ফুটারের লেখা বদলান।
-
-৩. পরিবর্তন প্রকাশের ৪টি সহজ ধাপ
------------------------------
-১) Preview draft দিয়ে দেখে নিন। Save local draft চাপলে এই ব্রাউজারে থাকবে।
-২) Download content.js চাপুন।
-৩) GitHub repo > Add file > Upload files > সদ্য ডাউনলোড করা content.js আপলোড করুন।
-   নিশ্চিত করুন নাম ঠিক content.js — content (1).js নয়।
-   একই মূল ফাইলটি Replace হবে। Commit changes চাপুন।
-৪) Pages deployment শেষ হলে ওয়েবসাইট রিফ্রেশ করুন।
-   কোনো পুরোনো ড্রাফট ভুল দেখালে editor.html-এ Reset to published চাপুন।
-   (এতে শুধু স্থানীয় ড্রাফট মুছবে, প্রকাশিত ওয়েবসাইট বদলাবে না।)
-
-৪. গুরুত্বপূর্ণ
------------------------------
-এডিটর লগইন-সুরক্ষিত সার্ভার নয়। অন্য কেউ নিজের ব্রাউজারে ড্রাফট বানাতে
-পারলেও আপনার GitHub repository-তে write access না থাকলে প্রকাশ করতে পারবে না।
-কোনো পাসওয়ার্ড, GitHub token, গোপন ক্লায়েন্ট তথ্য এডিটরে দেবেন না।
-অন্য ব্রাউজারে এডিট করতে চাইলে Download content.js / Import content.js ব্যবহার করুন।
-রিকোয়ারমেন্ট ফর্ম WhatsApp/Email app খুলে দেয়; ক্লায়েন্টকে সেখান থেকে Send চাপতে হবে।
-কোনো সার্ভারে ফর্ম জমা হয় না।
-Preview-এর কিছু ছবি AI-generated demo artwork। বাস্তব কাজের প্রমাণ হিসেবে ব্যবহার না করে
-নিজের প্রকৃত কাজ দিয়ে বদলান। LUVÉRA practice video নমুনা হিসেবে আছে।
-ভিডিও, স্টক প্রোফাইল ও সোশ্যাল লিংক অনুপস্থিত থাকলে এডিটর থেকে সেট করুন।
+Vercel Hobby ব্যক্তিগত/অবাণিজ্যিক ব্যবহারের জন্য; ব্যবসায়িক ওয়েবসাইটের জন্য উপযুক্ত বাণিজ্যিক প্ল্যান দেখুন। https://vercel.com/docs/limits

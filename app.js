@@ -2,8 +2,8 @@
 (async function(){
 const {esc:e,web,media,readDraft}=Nazim;
 const $=s=>document.querySelector(s);
-let d=SITE_CONTENT, draft=false;
-if(new URLSearchParams(location.search).has('draft')){try{const saved=await readDraft();if(saved){d=saved;draft=true}}catch{}}
+let d=SITE_CONTENT, draft=false;const requestedDraft=new URLSearchParams(location.search).has('draft');
+if(requestedDraft){try{const saved=await readDraft();if(saved){d=saved;draft=true}}catch{}}
 const p=d.profile,c=d.copy;
 const heading=t=>{const a=String(t||'').split(' ');return a.length>1?e(a.slice(0,-1).join(' '))+' <span class="accent">'+e(a.at(-1))+'</span>':e(t)};
 const heroName=t=>{const a=String(t||'').split(' ');const n=Math.ceil(a.length/2);return e(a.slice(0,n).join(' '))+' <span class="accent">'+e(a.slice(n).join(' '))+'</span>'};
@@ -23,7 +23,7 @@ const tools=d.tools.map(s=>'<div>'+media(s.icon,s.name,'tool-icon')+'<strong>'+e
 const benefits=d.benefits.map(s=>'<article class="glass benefit-card">'+media(s.icon,s.name,'benefit-art')+'<h3>'+e(s.name)+'</h3><p>'+e(s.description)+'</p></article>').join('');
 const contact=d.profileLinks.map((s,i)=>contactLinks[i]?'<a class="contact-row" href="'+e(contactLinks[i])+'" '+(i===0?'target="_blank" rel="noopener"':'')+'>'+media(s.icon,s.name,'contact-icon')+'<strong>'+e(s.name)+'</strong><span>→</span></a>':'<div class="contact-row disabled">'+media(s.icon,s.name,'contact-icon')+'<strong>'+e(s.name)+'</strong><small>Not set</small></div>').join('');
 const social=d.social.map(s=>'<div class="glass social-card">'+media(s.icon,s.name,'social-art')+external(s.name,s.url,'social-link')+'</div>').join('');
-$('#site').innerHTML=(draft?'<div class="draft-banner">Private draft preview — not published. <a href="editor.html">Back to Content Studio</a></div>':'')+
+$('#site').innerHTML=(draft?'<div class="draft-banner">Private draft preview — not published. <a href="editor.html">Back to Content Studio</a></div>':requestedDraft?'<div class="draft-banner">Draft unavailable — showing published content, not your saved draft. <a href="editor.html">Back to Content Studio</a></div>':'')+
 '<section id="home" class="hero"><div class="wrap hero-grid"><div class="hero-copy"><span class="eyebrow">'+e(p.tagline)+'</span><h1>'+heroName(p.name)+'</h1><h2>'+e(p.role)+'</h2><p>'+e(p.summary)+'</p><div class="actions">'+btn(c.heroPortfolio,'#portfolio')+btn(c.heroHire,'#inquiry','secondary')+'</div></div><div class="hero-visual">'+media(p.hero,p.name,'hero-art')+'</div></div></section>'+
 '<section id="about" class="section about"><div class="wrap about-grid">'+media(p.aboutPhoto,p.name,'about-art')+'<div class="about-copy"><span class="eyebrow">'+e(c.aboutHeading)+'</span><h2>'+heading(p.aboutTitle)+'</h2><h3>'+e(p.aboutRole)+'</h3><p>'+e(p.about)+'</p><div class="about-tags">'+d.services.slice(-2).map(s=>'<span>'+media(s.icon,s.name,'mini-art')+e(s.name)+'</span>').join('')+'<span><span class="mini-symbol">↗</span>Digital Marketing</span></div>'+btn(c.aboutButton,'#services')+'</div></div></section>'+
 section('services',c.servicesHeading,c.servicesSub,'<div class="grid three">'+cards+'</div>')+
@@ -50,7 +50,7 @@ let videoIndex=0;
 function renderVideo(i,play=false){const v=d.videos[i];if(!v){$('#video-main').innerHTML='<p>No videos published yet.</p>';return}videoIndex=i;const id=videoID(v.url),localVideo=/^data:video\/(mp4|webm);base64,[a-z0-9+/=]+$/i.test(v.url||'')?v.url:'',safeUrl=localVideo||web(v.url)||(/^assets\/[\w .%/-]+\.(mp4|webm|ogg)$/i.test(v.url||'')?v.url:'');
 let player;
 if(id&&/^[\w-]{11}$/.test(id)&&play)player='<iframe title="'+e(v.title)+'" src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
-else if(safeUrl&&!id&&(localVideo||/\.(mp4|webm|ogg)(?:[?#]|$)/i.test(safeUrl)))player='<video controls playsinline preload="metadata" '+(play?'autoplay ':'')+'src="'+e(safeUrl)+'" '+(!v.poster?.crop&&v.poster?.src&&Nazim.safe(v.poster.src)?'poster="'+e(v.poster.src)+'"':'')+'></video>';
+else if(safeUrl&&!id&&(localVideo||/\.(mp4|webm|ogg)(?:[?#]|$)/i.test(safeUrl)))player='<video controls playsinline preload="metadata" '+(play?'autoplay ':'')+'src="'+e(Nazim.assetURL(safeUrl))+'" '+(!v.poster?.crop&&v.poster?.src&&Nazim.safe(v.poster.src)?'poster="'+e(Nazim.assetURL(v.poster.src))+'"':'')+'></video>';
 else player='<div class="video-cover">'+media(v.poster,v.title,'video-poster')+(id?'<button class="play" data-play aria-label="Play video">▶</button>':'<span class="video-unavailable">Video not added yet</span>')+'</div>';
 $('#video-main').innerHTML='<div class="video-frame">'+player+(v.sample?'<span class="sample">Sample</span>':'')+'</div><div class="card-text"><h3>'+e(v.title)+'</h3><p>'+e(v.description)+'</p></div>';
 $('#video-list').innerHTML=d.videos.map((x,j)=>'<button class="glass video-choice '+(i===j?'selected':'')+'" data-video="'+j+'"><div class="image-wrap">'+media(x.poster,x.title,'video-thumb')+'<span class="thumb-play">▶</span></div><strong>'+e(x.title)+'</strong></button>').join('');

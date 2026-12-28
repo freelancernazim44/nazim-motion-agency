@@ -1,0 +1,30 @@
+{
+  "files": [
+    "index.html",
+    "editor.html",
+    "styles.css",
+    "editor.css",
+    "app.js",
+    "shared.js",
+    "editor.js",
+    "package.js",
+    "assets-manifest.json",
+    "README.md",
+    "START-HERE-BANGLA.txt",
+    "vercel.json",
+    "assets/about-art.png",
+    "assets/benefits-art.png",
+    "assets/contact-art.png",
+    "assets/footer-art.png",
+    "assets/hero-art.png",
+    "assets/inquiry-art.png",
+    "assets/luvera-motion-preview.mp4",
+    "assets/luvera-splash.png",
+    "assets/motion-art.png",
+    "assets/proof-art.png",
+    "assets/reviews-art.png",
+    "assets/services-art.png",
+    "assets/skills-art.png",
+    "assets/stock-art.png"
+  ]
+}
