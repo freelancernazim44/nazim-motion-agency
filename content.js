@@ -821,30 +821,30 @@ window.SITE_CONTENT = {
   ],
   "reviews": [
     {
-      "name": "Client name",
-      "project": "Project or service",
-      "text": "Client feedback will appear here.",
-      "rating": 0,
+      "name": "James Wilson",
+      "project": "Facebook Ads Management",
+      "text": "Excellent campaign management and professional communication.",
+      "rating": 5,
       "image": {
         "src": ""
       },
       "sample": true
     },
     {
-      "name": "Client name",
-      "project": "Project or service",
-      "text": "Client feedback will appear here.",
-      "rating": 0,
+      "name": "Sarah Johnson",
+      "project": "Instagram Marketing",
+      "text": "Great marketing strategy, creative ideas and excellent support.",
+      "rating": 5,
       "image": {
         "src": ""
       },
       "sample": true
     },
     {
-      "name": "Client name",
-      "project": "Project or service",
-      "text": "Client feedback will appear here.",
-      "rating": 0,
+      "name": "Tanvir Ahmed",
+      "project": "Motion Graphics & Video Commercial",
+      "text": "Excellent video quality, creative storytelling and professional service. Highly recommended!",
+      "rating": 5,
       "image": {
         "src": ""
       },
