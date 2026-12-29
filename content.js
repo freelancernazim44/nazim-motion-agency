@@ -476,58 +476,34 @@ window.SITE_CONTENT = {
       "poster": {
         "src": "assets/luvera-splash.png"
       },
-      "url": "assets/luvera-motion-preview.mp4",
+      "url": "https://youtube.com/shorts/V9ja6diZxEQ?feature=share",
       "sample": true
     },
     {
-      "title": "Honey Product Ad",
-      "description": "Sample cover — add your video",
+      "title": "Sherpur Agror – Organic Product Ad",
+      "description": "Creative promotional video showcasing fresh farm vegetables and farm-to-home delivery.",
       "poster": {
-        "src": "assets/motion-art.png",
-        "crop": [
-          1090,
-          181,
-          342,
-          175,
-          1672,
-          941
-        ]
+        "src": "assets/uploads/e705db02-baea-4fe4-939c-f37da59b2b61.png"
       },
-      "url": "",
+      "url": "https://youtube.com/shorts/yTFuZwz4n4M?feature=share",
       "sample": true
     },
     {
-      "title": "Brand Motion",
-      "description": "Sample cover — add your video",
+      "title": "Diamond Rush BD – Gaming Top-Up Tutorial & Promotional Video",
+      "description": "A professional promotional and tutorial video showcasing the Diamond Rush BD gaming top-up platform, including account registration, dashboard navigation, payment methods, adding funds and order placement.\n\nCreative Video Production by Nazim Motion Agency.",
       "poster": {
-        "src": "assets/motion-art.png",
-        "crop": [
-          1090,
-          390,
-          342,
-          175,
-          1672,
-          941
-        ]
+        "src": "assets/uploads/4169fd57-cf09-4565-94d6-bf1bf73b038e.png"
       },
-      "url": "",
+      "url": "https://youtu.be/UKCQfQzWa10?si=wF6SGrALqDuhrHwi",
       "sample": true
     },
     {
-      "title": "Social Media Ad",
-      "description": "Sample cover — add your video",
+      "title": "Women's Fashion Sneakers – Creative UGC Product Commercial",
+      "description": "A creative UGC-style footwear commercial featuring elegant women's sneakers, realistic product presentation, lifestyle visuals and premium advertising aesthetics.\n\nCreative Video Production by Nazim Motion Agency.",
       "poster": {
-        "src": "assets/motion-art.png",
-        "crop": [
-          1090,
-          595,
-          342,
-          185,
-          1672,
-          941
-        ]
+        "src": "assets/uploads/13f76cc7-0e1d-4a47-a5db-fcb090c3b247.png"
       },
-      "url": "",
+      "url": "https://youtube.com/shorts/nAsJLW_ox-s?feature=share",
       "sample": true
     }
   ],
