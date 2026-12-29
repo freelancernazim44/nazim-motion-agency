@@ -878,7 +878,7 @@ window.SITE_CONTENT = {
   "social": [
     {
       "name": "Facebook",
-      "url": "",
+      "url": "https://www.facebook.com/freelancerruhulamind",
       "icon": {
         "src": "assets/contact-art.png",
         "crop": [
@@ -893,7 +893,7 @@ window.SITE_CONTENT = {
     },
     {
       "name": "Instagram",
-      "url": "",
+      "url": "https://www.instagram.com/free.lancerruhulamin/",
       "icon": {
         "src": "assets/contact-art.png",
         "crop": [
@@ -908,7 +908,7 @@ window.SITE_CONTENT = {
     },
     {
       "name": "YouTube",
-      "url": "",
+      "url": "https://www.youtube.com/channel/UCggHXhV4HX_5fuit3hjo8og",
       "icon": {
         "src": "assets/contact-art.png",
         "crop": [
@@ -923,7 +923,7 @@ window.SITE_CONTENT = {
     },
     {
       "name": "LinkedIn",
-      "url": "",
+      "url": "https://www.linkedin.com/in/mdruhulamindigital/",
       "icon": {
         "src": "assets/contact-art.png",
         "crop": [
